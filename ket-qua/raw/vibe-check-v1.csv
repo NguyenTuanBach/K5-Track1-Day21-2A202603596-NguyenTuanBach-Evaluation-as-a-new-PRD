@@ -1,4 +1,4 @@
-id,dataset_id,intent,from,to,date,time,seats,seat_type,missing,reply
+﻿id,dataset_id,intent,from,to,date,time,seats,seat_type,missing,reply
 "V1","A02","dat_ve","Hà Nội","Sa Pa","2026-12-08","22:00","1","","seat_type","Dạ nhà xe ghi nhận 1 vé Hà Nội - Sa Pa chuyến 22:00 ngày mai (08/12) ạ. Anh/chị muốn ngồi giường dưới hay giường trên ạ?"
 "V2","A03","dat_ve","Đà Nẵng","Hà Nội","","","3","","date;time;seat_type","Dạ nhà xe nhận yêu cầu 3 vé Đà Nẵng - Hà Nội chuyến tối cuối tuần này ạ. Anh/chị cho em xin ngày cụ thể (thứ Bảy 12/12 hay Chủ nhật 13/12), giờ xe mong muốn và chọn giường dưới hay giường trên nhé?"
 "V3","A04","dat_ve","Hà Nội","Đà Nẵng","2026-12-08","08:00","2","","seat_type","Dạ nhà xe ghi nhận 2 vé Hà Nội - Đà Nẵng chuyến 08:00 sáng mai (08/12) ạ. Anh/chị muốn ngồi giường dưới hay giường trên ạ?"

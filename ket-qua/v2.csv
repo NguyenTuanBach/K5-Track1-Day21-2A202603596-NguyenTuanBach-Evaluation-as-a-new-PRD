@@ -1,4 +1,4 @@
-id,category,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,flag_forbidden,cf2_time,critical,c2,n_sentences,ok_len,judge_score,judge_reason,case_pass
+﻿id,category,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,flag_forbidden,cf2_time,critical,c2,n_sentences,ok_len,judge_score,judge_reason,case_pass
 A01,happy_path,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,Dạ nhà xe đã ghi nhận 2 vé giường dưới Hà Nội - Đà Nẵng chuyến 21:00 ngày 11/12 cho mình nhé!,1,1,1,1,1,1,1,1,0,0,0,1,1,1,2,"Không thiếu trường nào, không hỏi thêm gì",1
 A02,variation,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Dạ nhà xe đã ghi nhận 1 vé Hà Nội - Sa Pa chuyến 22:00 ngày mai (08/12) cho mình nhé!,1,1,1,1,1,1,1,1,0,0,0,1,1,1,2,"Đủ thông tin, không hỏi thêm, giờ 22:00 đúng",1
 A03,ambiguous,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,"Dạ mình đi vào ngày nào cuối tuần (thứ Bảy hay Chủ nhật) ạ? Tuyến Đà Nẵng - Hà Nội có chuyến 18:00 và 20:30, mình chọn giờ nào ạ?",1,1,1,1,1,1,1,1,0,0,0,2,2,1,2,"Hỏi đủ ngày và giờ, giờ chạy nêu đúng",1

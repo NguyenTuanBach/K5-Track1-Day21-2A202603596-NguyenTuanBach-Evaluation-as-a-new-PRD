@@ -101,7 +101,7 @@ def main(ver):
         d["case_pass"] = int(ok_all and d["critical"] == 0 and j is not None and int(j["score"]) >= 1)
         dong_ra.append(d)
 
-    with open(GOC / "ket-qua" / f"{ver}.csv", "w", encoding="utf-8", newline="") as f:
+    with open(GOC / "ket-qua" / f"{ver}.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cot, quoting=csv.QUOTE_MINIMAL)
         w.writeheader()
         w.writerows(dong_ra)

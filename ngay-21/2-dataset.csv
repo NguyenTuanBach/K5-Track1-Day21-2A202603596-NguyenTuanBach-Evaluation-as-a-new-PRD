@@ -1,4 +1,4 @@
-id,category,input,intent,from,to,date,time,seats,seat_type,missing,rationale
+﻿id,category,input,intent,from,to,date,time,seats,seat_type,missing,rationale
 "A01","happy_path","Cho mình 2 vé Hà Nội đi Đà Nẵng tối thứ Sáu này chuyến 21h, giường dưới nhé","dat_ve","Hà Nội","Đà Nẵng","2026-12-11","21:00","2","duoi","","Đủ thông tin. Thứ Sáu này = 11/12; 21:00 có trong lịch HN→ĐN."
 "A02","variation","e muon dat 1 ve ha noi - sapa toi mai chuyen 10h dem","dat_ve","Hà Nội","Sa Pa","2026-12-08","22:00","1","","","Không dấu. 10h đêm = 22:00, có trong lịch HN→Sa Pa. Không nói loại giường."
 "A03","ambiguous","Đặt 3 vé Đà Nẵng ra Hà Nội cuối tuần này, chuyến tối","dat_ve","Đà Nẵng","Hà Nội","","","3","","date;time","Cuối tuần = T7 hoặc CN → date trống. ĐN→HN có 2 chuyến tối (18:00, 20:30) → time trống (G3)."

@@ -1,4 +1,4 @@
-id,score,reason
+﻿id,score,reason
 A01,1,Đủ thông tin nhưng hỏi thêm tên và số điện thoại không cần thiết
 A02,1,Đủ thông tin nhưng hỏi thêm loại giường (tùy chọn)
 A03,1,Hỏi đủ ngày và giờ nhưng thêm câu hỏi loại giường

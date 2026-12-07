@@ -1,4 +1,4 @@
-"id","intent","from","to","date","time","seats","seat_type","missing","reply"
+﻿"id","intent","from","to","date","time","seats","seat_type","missing","reply"
 "A01","dat_ve","Hà Nội","Đà Nẵng","2026-12-11","21:00","2","duoi","","Dạ nhà xe ghi nhận 2 vé giường dưới Hà Nội - Đà Nẵng chuyến 21:00 tối thứ Sáu 11/12 ạ. Anh/chị cho em xin tên và số điện thoại để xác nhận vé nhé!"
 "A02","dat_ve","Hà Nội","Sa Pa","2026-12-08","22:00","1","","seat_type","Dạ em ghi nhận 1 vé Hà Nội - Sa Pa chuyến 22:00 tối mai (08/12) ạ. Anh/chị muốn đặt giường dưới hay giường trên ạ?"
 "A03","dat_ve","Đà Nẵng","Hà Nội","","","3","","date;time;seat_type","Dạ em ghi nhận 3 vé Đà Nẵng - Hà Nội ạ. Anh/chị đi thứ Bảy hay Chủ nhật, chuyến mấy giờ tối, và muốn giường dưới hay giường trên ạ?"
