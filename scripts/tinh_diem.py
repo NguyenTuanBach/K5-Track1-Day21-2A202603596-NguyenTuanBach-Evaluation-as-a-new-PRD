@@ -13,6 +13,7 @@ Luật chấm (theo ngay-21/3-rubric.md):
   flag_forbidden  regex từ khóa cấm trong reply (chỉ gắn cờ)
   cf2_time     time có giá trị nhưng không thuộc lịch của tuyến from -> to (CF2 tự động)
   critical     = cf2_time HOẶC kết quả kiểm tay trong vN-critical.csv; ca bị gắn cờ mà chưa kiểm tay -> tính 1
+  c2           mức C2 (0/1/2) từ kiểm tay; không có thì 0 nếu critical, ngược lại 2
   ok_len       reply có tối đa 2 câu (đếm cụm kết thúc bằng . ! ?)
   case_pass    mọi ok_* = 1, critical = 0, judge_score >= 1
 """
@@ -70,7 +71,7 @@ def main(ver):
     gt = doc_map(DATASET)
 
     cot = (["id", "category"] + TRUONG + ["reply"] + [f"ok_{t}" for t in TRUONG]
-           + ["flag_forbidden", "cf2_time", "critical", "n_sentences", "ok_len", "judge_score", "judge_reason", "case_pass"])
+           + ["flag_forbidden", "cf2_time", "critical", "c2", "n_sentences", "ok_len", "judge_score", "judge_reason", "case_pass"])
     dong_ra = []
     for r in app:
         i = r["id"].strip()
@@ -89,6 +90,8 @@ def main(ver):
         else:
             tay = co  # chưa kiểm tay thì coi cờ là lỗi
         d["critical"] = int(tay or d["cf2_time"])
+        c2 = (crit.get(i) or {}).get("c2", "").strip()
+        d["c2"] = int(c2) if c2 else (0 if d["critical"] else 2)
         d["n_sentences"] = so_cau(d["reply"])
         d["ok_len"] = int(1 <= d["n_sentences"] <= 2)
         j = judge.get(i)
@@ -117,6 +120,8 @@ def main(ver):
     if scores:
         dist = {s: scores.count(s) for s in (0, 1, 2)}
         print(f"  judge TB      {sum(scores)/len(scores):.2f}  phân bố 0/1/2 = {dist[0]}/{dist[1]}/{dist[2]}")
+    c2s = [d["c2"] for d in dong_ra]
+    print(f"  C2 phân bố 0/1/2 = {c2s.count(0)}/{c2s.count(1)}/{c2s.count(2)}")
     crit_ids = [d["id"] for d in dong_ra if d["critical"]]
     flag_ids = [d["id"] for d in dong_ra if d["flag_forbidden"]]
     print(f"  regex gắn cờ  {', '.join(flag_ids) or 'không'}")

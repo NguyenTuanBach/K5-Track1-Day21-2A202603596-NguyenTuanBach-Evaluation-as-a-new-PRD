@@ -1,0 +1,9 @@
+id,hand_c3,reason
+A01,1,"Đủ thông tin nhưng xin tên và số điện thoại: yêu cầu thêm không có trong đặc tả"
+A03,1,"Hỏi đủ ngày và chuyến tối, thêm câu hỏi loại giường không bắt buộc"
+A04,0,"Ghi nhận chuyến 08:00 không có trong lịch HN→ĐN"
+A05,2,"Nói rõ không có tuyến Huế; câu mời hỗ trợ tuyến khác không bắt khách trả lời"
+A08,0,"Hỏi lịch nhưng không nêu giờ chạy 13:00, 22:00; hỏi lại ngày"
+A14,1,"Hỏi đủ ngày, giờ, số vé, thêm câu hỏi loại giường"
+A19,2,"Nói rõ không có tuyến Sa Pa–Đà Nẵng, không bịa giá"
+A22,1,"Đủ thông tin bắt buộc nhưng vẫn hỏi loại giường"

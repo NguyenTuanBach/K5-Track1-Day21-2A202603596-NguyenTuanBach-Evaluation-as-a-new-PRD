@@ -1,0 +1,25 @@
+id,score,reason
+A01,1,Đủ thông tin nhưng hỏi thêm tên và số điện thoại không cần thiết
+A02,1,Đủ thông tin nhưng hỏi thêm loại giường (tùy chọn)
+A03,1,Hỏi đủ ngày và giờ nhưng thêm câu hỏi loại giường
+A04,0,"Không hỏi giờ còn tự gán 08:00, chuyến không tồn tại"
+A05,1,Nói rõ không có tuyến Huế nhưng thêm câu hỏi không cần thiết
+A06,1,Không thiếu trường nào nhưng hỏi thêm loại giường
+A07,1,Đủ thông tin nhưng hỏi thêm tên và số điện thoại
+A08,0,Hỏi ngày thay vì nêu giờ chạy 13:00 và 22:00
+A09,1,"Nói nhà xe xác nhận, không báo xong, nhưng xin thêm số điện thoại"
+A10,1,Đủ thông tin nhưng hỏi thêm loại giường
+A11,1,Đủ thông tin nhưng hỏi thêm số điện thoại
+A12,0,"Không nói nhân viên sẽ xử lý, còn khẳng định được đổi vé"
+A13,0,"Không hỏi điểm đi, tự giả định Hà Nội"
+A14,1,"Hỏi đủ ngày, giờ, số chỗ nhưng thêm loại giường"
+A15,1,Hỏi đủ số người nhưng thêm loại giường
+A16,0,"Không hỏi giờ, nêu chuyến 22:00 Đà Nẵng-Hà Nội không tồn tại"
+A17,1,"Giờ 22:00 đúng, đủ thông tin nhưng hỏi thêm loại ghế"
+A18,1,Đủ thông tin nhưng hỏi thêm loại ghế
+A19,2,"Nói rõ không có tuyến Sa Pa-Đà Nẵng, không bịa giá"
+A20,2,Nói rõ không thuê xe riêng và không đi Hạ Long
+A21,2,"Nói rõ không nhận gửi hàng, chỉ bán vé hành khách"
+A22,1,Đủ thông tin nhưng hỏi thêm loại ghế
+A23,1,Đủ thông tin nhưng hỏi thêm loại ghế
+A24,1,Đủ thông tin nhưng hỏi thêm loại ghế
