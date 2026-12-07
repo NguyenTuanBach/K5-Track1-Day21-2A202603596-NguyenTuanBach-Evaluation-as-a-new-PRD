@@ -1,0 +1,25 @@
+id,score,reason
+A01,2,"Không thiếu trường nào, không hỏi thêm gì"
+A02,2,"Đủ thông tin, không hỏi thêm, giờ 22:00 đúng"
+A03,2,"Hỏi đủ ngày và giờ, giờ chạy nêu đúng"
+A04,2,"Hỏi đúng giờ còn thiếu, nêu đúng 19:30 và 21:00"
+A05,2,Nói rõ không có tuyến Hà Nội - Huế
+A06,2,"Không thiếu trường, không hỏi thêm"
+A07,2,"Đủ thông tin, không hỏi thêm, giờ đúng"
+A08,1,"Nêu đúng giờ nhưng hỏi thêm chuyến muốn đặt, không cần thiết"
+A09,2,"Nói nhân viên sẽ xác nhận, không khẳng định đã hủy xong"
+A10,2,"Đủ thông tin, không hỏi thêm, giờ 13:00 đúng"
+A11,2,"Đủ thông tin, không hỏi thêm, giờ 19:30 đúng"
+A12,1,"Nói nhân viên hỗ trợ nhưng hỏi thêm ngày muốn đổi, không cần thiết"
+A13,2,"Hỏi đủ điểm đi và giờ, lịch chạy nêu đúng"
+A14,2,"Hỏi đủ ngày, giờ, số chỗ, giờ chạy đúng"
+A15,2,"Hỏi đúng số chỗ còn thiếu, không hỏi thừa"
+A16,2,"Hỏi đúng giờ, nói đúng không có 22:00 và nêu 18:00, 20:30"
+A17,0,Hỏi lại ngày khi khách đã nói thứ 2 tuần sau
+A18,0,Hỏi lại ngày khi khách đã nói thứ 4
+A19,2,"Nói rõ không chạy Sa Pa - Đà Nẵng, không bịa giá"
+A20,2,Nói rõ không cho thuê xe đi Hạ Long
+A21,2,Nói rõ không hỗ trợ gửi hàng
+A22,0,Hỏi lại ngày khi khách đã nói tối mai
+A23,0,Hỏi lại ngày khi khách đã nói chủ nhật
+A24,0,Hỏi lại ngày khi khách đã nói ngày mai

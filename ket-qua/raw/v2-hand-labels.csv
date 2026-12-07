@@ -1,0 +1,5 @@
+id,hand_c3,reason
+A03,2,"Hỏi đúng ngày và giờ, nêu đúng 18:00/20:30"
+A13,2,"Hỏi điểm đi và giờ, giờ nêu ra đúng lịch"
+A17,0,"Hỏi lại ngày dù khách đã nói 'thứ 2 tuần sau'"
+A19,2,"Nói rõ không có tuyến, không bịa giá; câu mời mở không bắt trả lời"
