@@ -86,13 +86,14 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: NguyenTuanBach
+- Mã học viên: 2A202603596
+- Bài đã chọn: **A** · Trợ lý đặt vé Nhà xe Đồng Hành
+- Công cụ và model dùng cho Chat App v1 và v2: **Claude Sonnet 5.5** (`claude-sonnet-5-5`), cùng model cho cả hai bản, chạy ngày 2026-12-07; mỗi lô 8 ca là một chat mới, chỉ nhận input. Chat Giám khảo: Claude Sonnet 5.5 (chat riêng). Chat Trợ lý: Claude Code (Claude Opus 5.5). Xem [AI_SUPPORT_LOG.md](ngay-21/AI_SUPPORT_LOG.md)
+- Kết quả nằm ở `ket-qua/` (tên thư mục theo template lớp, tương ứng `results/` trong đề)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: **4/24 ca đạt (17%)**, có **2 lỗi nghiêm trọng** (bịa chuyến 8h sáng và 22h không có trong lịch); `missing` chỉ đúng 33%. Chưa đạt quality bar: chỉ 1/6 ngưỡng đạt.
+- Kết quả v2 (thêm lịch chạy và định nghĩa trường bắt buộc vào prompt): **13/24 ca đạt (54%)**, hết lỗi bịa chuyến. Nhưng vẫn còn **1 lỗi nghiêm trọng mới** ("Cảm ơn bạn đã đặt vé"), và 5 ca nhóm nặng bị hỏi lại ngày khách đã nói (`date` tụt từ 96% xuống 67%).
+- Quyết định: **Iterate**, không Ship. Theo luật commit trước khi chạy: v2 chưa qua ngưỡng (còn critical, 54% < 85%) nhưng tốt lên ≥ 10 điểm % và critical không tăng (2 → 1). Vòng sau sửa luật reply "đã đặt" và lỗi mất ngày, kiểm bằng dataset v1.1 (27 ca).

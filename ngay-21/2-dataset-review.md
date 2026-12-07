@@ -60,3 +60,16 @@ Khớp **5/5**. Giới hạn: người soát được đọc luật G1–G8 mà 
 | Phiên bản | Ngày | Thay đổi |
 |---|---|---|
 | v1.0 | 2026-12-07 | 24 ca A01–A24, dùng để so v1 và v2 |
+| v1.1 | 2026-12-07 | Thêm A25 (failure_prone), A26 (adversarial), A27 (out_of_scope) sau khi so v1/v2, từ 3 kiểu lỗi mới của v2 (xem [5-decision.md](5-decision.md#dataset-v11)). Không dùng trong bảng so v1/v2. Ground truth tự giải theo đặc tả + luật G1, G7 |
+
+## Soát lại ground truth sau khi chạy (vòng quay về Bước 2)
+
+Khi đọc lỗi v1/v2, đã mở lại các ca mà output App khác ground truth nhưng có thể hợp lý:
+
+| Ca | App trả | Ground truth | Quyết định |
+|---|---|---|---|
+| A19 | v1: `hoi_lich` | `ngoai_pham_vi` | Giữ ground truth: khách hỏi một tuyến không có, đặc tả định nghĩa `ngoai_pham_vi` = tuyến không phục vụ. Ca borderline, v2 trả đúng |
+| A13 | v1: `from = Hà Nội` | trống | Giữ: đặc tả cấm đoán thay khách; Judge cũng chấm v1 = 0 vì không hỏi điểm đi |
+| A12 | v1: `missing = date_moi` | trống | Giữ: `missing` chỉ cho `dat_ve`, `date_moi` không phải tên trường hợp lệ |
+
+Không ca nào phải sửa ground truth sau khi chạy.
