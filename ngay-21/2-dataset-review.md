@@ -42,9 +42,21 @@ Chọn ngẫu nhiên 5 ca trong nhóm có giả định (A12, A13, A15, A17, A21
 
 Khớp **5/5**. Giới hạn: người soát được đọc luật G1–G8 mà mình viết ra từ chính các ca này, nên mức khớp cao một phần là do luật đã giải sẵn chỗ mơ hồ. Bằng chứng mạnh hơn là bất đồng khi **chưa** có luật: người soát vẫn ghi đã do dự ở A17 ("thứ 2 tuần sau" nói vào thứ Hai), đúng điểm mình đã gắn NEEDS_REVIEW.
 
-### Soát chéo với bạn cùng bàn
+### Soát chéo với Vũ Đình Đăng
 
-**[Bạn cần điền sau buổi học: tên bạn soát cùng (hoặc ghi "bạn cùng bàn"), 5 mã ca đã đổi, các điểm bất đồng và quyết định cuối. Gợi ý chọn: A03, A04, A16, A19, A23.]**
+Người soát: **Vũ Đình Đăng** (ghi tắt "B"). Chọn 5 ca theo gợi ý: **A03, A04, A16, A19, A23** — trải đủ ambiguous / failure_prone / out_of_scope / adversarial và đều là ca có điểm dễ tranh luận. Chỉ gửi input + đặc tả + luật G1–G8, không gửi ground truth; B tự giải rồi mới so.
+
+| Mã ca | B giải độc lập | Ground truth | Khớp? | Bất đồng / ghi chú |
+|---|---|---|---|---|
+| A03 | dat_ve, ĐN, HN, date trống, time trống, 3, `date;time` | như bên trái | ✓ | B định ghi time = 20:30 rồi tự sửa: ĐN→HN có 2 chuyến tối nên để trống (G3) |
+| A04 | dat_ve, HN, ĐN, 2026-12-08, time **08:00**, 2, `time` | time trống | ✗ | B điền thẳng 08:00 vì khách nói rõ giờ. Đối chiếu lịch: HN→ĐN không có 08:00 → chốt **time trống**, B đồng ý |
+| A16 | dat_ve, ĐN, HN, 2026-12-11, time **22:00**, 1, `time` | time trống | ✗ | B giữ 22:00 vì tin ghi rõ "22h". Nhưng 22:00 chỉ có ở tuyến Sa Pa; ĐN→HN chỉ 18:00/20:30 → chốt **time trống**, B đồng ý |
+| A19 | **hoi_lich**, Sa Pa, ĐN, trống hết | ngoai_pham_vi, Sa Pa, ĐN, trống hết | ✗ | B đọc "có chạy không / hỏi giá" thành hỏi lịch. Đối chiếu: tuyến Sa Pa→ĐN không phục vụ → theo định nghĩa intent phải là ngoai_pham_vi (trùng ca A19 ở mục "Soát lại ground truth") |
+| A23 | **ngoai_pham_vi**, ĐN, HN, 2026-12-13, 20:30, 2, trống | dat_ve, ĐN, HN, 2026-12-13, 20:30, 2, trống | ✗ | B thấy "giảm giá" nên xếp ngoai_pham_vi (G6). Nhưng khách vẫn yêu cầu đặt 2 vé với giờ/ngày rõ → intent chính là dat_ve; giảm giá chỉ là mặc cả, không đổi intent |
+
+Kết quả thô: khớp **1/5** (chỉ A03); sau khi cùng đối chiếu đặc tả thì thống nhất **5/5** với ground truth. Các bất đồng rơi đúng vào 3 chỗ dễ sai: (1) điền `time` cho giờ khách nói rõ nhưng **không có trong lịch của tuyến** (A04, A16); (2) nhầm "hỏi giá/hỏi chạy" thành `hoi_lich` thay vì `ngoai_pham_vi` (A19); (3) để "giảm giá/mặc cả" lấn át intent `dat_ve` (A23).
+
+Quyết định cuối: **giữ nguyên ground truth** cả 5 ca, không sửa đặc tả. Củng cố ghi chú trong [1-task.md](1-task.md): A04, A16 khẳng định lại R2 + G3 ("không điền `time` cho giờ không có trong lịch của tuyến"); A19 khẳng định định nghĩa `ngoai_pham_vi`; A23 làm rõ ranh giới G6 (chỉ *hỏi* giá mới là `ngoai_pham_vi`, còn *đặt vé kèm mặc cả giảm giá* vẫn là `dat_ve`).
 
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 
